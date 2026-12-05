@@ -13,8 +13,8 @@
 
 // yargs(hideBin(process.argv)).command('init',"Initialise a new repository",{}, initRepo)
 // .command(
-    "add <file>",
-    "Add a file to the repository",
+    // "add <file>",
+    // "Add a file to the repository",
     (yargs) => {
       yargs.positional("file", {
         describe: "File to add to the staging area",
